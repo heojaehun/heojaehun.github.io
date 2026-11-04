@@ -29,8 +29,8 @@ enableRobotsTXT = true
 [languages]
   [languages.en]
     title = "작업실록"
-    languageName = "en-US"
-    LanguageCode = "en-US"
+    label = "en-US"
+    locale = "en-US"
     contentDir = "content"
 
 [params]
