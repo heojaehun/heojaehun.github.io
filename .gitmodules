@@ -1,7 +1,4 @@
-[submodule "themes/themes/hugo-bearcub"]
-	path = themes/themes/hugo-bearcub
-	url = https://github.com/clente/hugo-bearcub
 [submodule "themes/hugo-bearblog"]
 	path = themes/hugo-bearblog
-	url = https://github.com/heojaehun/hugo-bearblog.git
+	url = git@github.com:heojaehun/hugo-bearblog.git
   branch = my
