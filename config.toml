@@ -70,3 +70,6 @@ enableRobotsTXT = true
     email = "heojaehun@gmail.com" # Added to the footer so readers can reply to posts
     #twitter = "jakupsil" # Twitter handle (without '@')
     #facebook_admin = "0000000000" # Facebook Page Admin ID
+
+  [markup.goldmark.renderer]
+    unsafe = true
